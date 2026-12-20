@@ -33,7 +33,7 @@ A native Android music app built on Koda for Arabic repertoire—featuring bilin
 ### Adaptive AI Game *(Early Prototype)*
 `Godot 4` · `Local Neural Networks`
 
-An early-stage 3D action game exploring what happens when enemies actually learn how you play instead of following scripted patterns or difficulty sliders. The core idea is using lightweight neural networks running locally on CPU so opponents adapt to your habits mid-run—forcing you to keep changing tactics rather than memorizing fixed AI behavior.
+An early-stage 3D action game exploring what happens when enemies actually learn how you play instead of following scripted patterns or difficulty sliders. The core idea combines **custom neural networks trained beforehand** for baseline behavior with **live neural-network training on your CPU as you play**—so opponents adapt to your habits mid-run and force you to keep changing tactics.
 
 ---
 
