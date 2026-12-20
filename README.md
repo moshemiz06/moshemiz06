@@ -22,6 +22,14 @@ A full-stack web library for the Syrian Jewish liturgical music tradition, desig
 
 A native Android music app built on Koda for Arabic repertoire—featuring bilingual song display (English transliteration first, Arabic script secondary), automatic local transliteration, composition grouping, maqam discovery pages, performance-aware browsing, Apple Music playlist metadata import, and playlist sharing.
 
+<p align="center">
+  <img src="assets/arabic-music-explore.png" alt="Arabic Music — Explore" width="31%" />
+  &nbsp;
+  <img src="assets/arabic-music-maqam.png" alt="Arabic Music — Maqam Nahawand" width="31%" />
+  &nbsp;
+  <img src="assets/arabic-music-now-playing.png" alt="Arabic Music — Now Playing" width="31%" />
+</p>
+
 ---
 
 ## Stack
