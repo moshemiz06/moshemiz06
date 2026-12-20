@@ -13,6 +13,10 @@ Building practical web and mobile apps—focused on cultural music archives, aud
 
 A full-stack web library for the Syrian Jewish liturgical music tradition, designed around five dedicated views (**Calendar**, **Songs**, **Prayers**, **Maqam**, and **Library**) with unified search, a persistent audio player, and an interactive maqam hub featuring a built-in scale player and practice mode. Built across 160+ pull requests with automated lyric and media manifest verification, edge caching, and tailored desktop and mobile layouts.
 
+![Pizmonim Archive — Weekly Shabbat Calendar and Service View](assets/pizmonim-calendar.png)
+
+![Pizmonim Archive — Maqam Rast Hub and Quarter-Tone Scale Player](assets/pizmonim-maqam.png)
+
 ### Arabic Music
 `Kotlin` · `Android`
 
