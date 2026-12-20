@@ -33,7 +33,12 @@ A native Android music app built on Koda for Arabic repertoire—featuring bilin
 ### Adaptive AI Wave-Survival Game *(Early Prototype)*
 `Godot 4` · `Local Neural Networks`
 
-An early-stage 3D wave-survival game set inside an AI lab during a containment incident—exploring enemy robot squads steered by lightweight local neural networks that learn and adapt to your movement habits in real time during a run.
+An early-stage 3D action game set inside a frontier AI lab during a containment incident—fighting through waves of rogue delivery robots as the facility adapts to trap you.
+
+Instead of scripted enemy patterns or flat difficulty sliders, the idea I'm exploring is **genuine mid-run adaptation on local CPU**:
+- **Learning how you play:** lightweight neural networks observe your movement, kiting routes, and habits during a run so tactics that worked early stop working as waves escalate.
+- **Adaptive environment & squad pressure:** the facility tracks the exits you keep relying on to lock down routes while robot squads shift from individual chases to coordinated flanking.
+- **Headless-first simulation:** decoupled 60 Hz simulation in Godot 4 so combat mechanics and adaptive policies can be trained, replayed, and stress-tested independently of rendering.
 
 ---
 
