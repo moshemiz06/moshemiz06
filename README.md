@@ -30,7 +30,7 @@ A native Android music app built on Koda for Arabic repertoire—featuring bilin
   <img src="assets/arabic-music-now-playing.png" alt="Arabic Music — Now Playing" width="31%" />
 </p>
 
-### Fail Open *(Early Prototype)*
+### Adaptive AI Wave-Survival Game *(Early Prototype)*
 `Godot 4` · `Local Neural Networks`
 
 An early-stage 3D wave-survival game set inside an AI lab during a containment incident—exploring enemy robot squads steered by lightweight local neural networks that learn and adapt to your movement habits in real time during a run.
